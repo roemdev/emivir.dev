@@ -489,10 +489,34 @@ a {
   overflow: hidden;
 }
 
+.demo-shot-wrap {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #0c0c10;
+}
+
+.demo-shot {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.demo-card:hover .demo-shot {
+  transform: scale(1.03);
+}
+
 .demo-url {
   font-size: 11px;
   color: var(--text-dim);
   letter-spacing: 0.01em;
+  transition: color 0.18s ease;
+}
+
+.demo-card:hover .demo-url {
+  color: var(--text-muted);
 }
 
 .demo-highlights {
