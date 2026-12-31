@@ -449,6 +449,11 @@ img {
   margin-bottom: 10px;
 }
 
+.demo-plan {
+  color: var(--accent);
+  font-weight: 500;
+}
+
 .demo-body h3 {
   font-size: 24px;
   font-weight: 600;

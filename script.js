@@ -104,7 +104,7 @@ document.addEventListener("DOMContentLoaded", () => {
       event.preventDefault();
       const name = (document.getElementById("client-name")?.value || "").trim();
       const business = (document.getElementById("business-type")?.value || "").trim();
-      const plan = (planSelect?.value || "Plan Esencial ($60)").trim();
+      const plan = (planSelect?.value || "Plan Esencial ($80)").trim();
 
       const lines = [
         name ? `Hola Emivir, soy ${name}.` : "Hola Emivir.",
