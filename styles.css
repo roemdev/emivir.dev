@@ -1297,7 +1297,6 @@ img {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
-  margin-bottom: 40px;
 }
 
 .infra-card {
@@ -1327,69 +1326,6 @@ img {
   font-size: 15.5px;
   color: var(--text-muted);
   line-height: 1.6;
-}
-
-.stack-box {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 32px;
-}
-
-.stack-box-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 16px;
-  flex-wrap: wrap;
-  padding-bottom: 22px;
-  margin-bottom: 24px;
-  border-bottom: 1px solid var(--border);
-}
-
-.stack-box-head h3 {
-  font-size: 22px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-}
-
-.stack-box-head span {
-  font-size: 13px;
-  color: var(--text-dim);
-}
-
-.stack-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 28px 36px;
-}
-
-.stack-group h4 {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--text-dim);
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  margin-bottom: 12px;
-}
-
-.tech-tags {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.tech-tag {
-  font-family: var(--font-mono);
-  font-size: 13px;
-  color: var(--text);
-  background: var(--bg);
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius);
-  padding: 6px 11px;
-  line-height: 1.2;
 }
 
 .social-grid {
@@ -1573,8 +1509,7 @@ img {
   }
 
   .principles-grid,
-  .infra-grid,
-  .stack-grid {
+  .infra-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1644,8 +1579,7 @@ img {
     padding: 56px 0 44px;
   }
 
-  .cta-banner,
-  .stack-box {
+  .cta-banner {
     padding: 28px 24px;
   }
 
