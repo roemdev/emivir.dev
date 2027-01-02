@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>emivir.dev — Páginas web simples para tu negocio</title>
-  <meta name="description" content="Diseño páginas web rápidas y claras para negocios y profesionales independientes. Incluye tu dirección propia y correo profesional desde $80.">
+  <title>emivir.dev — Diseño de páginas web para tu negocio o proyecto</title>
+  <meta name="description" content="Diseño páginas web rápidas y claras para negocios, emprendedores, profesionales independientes y proyectos. Incluye dominio .com y correo profesional desde $80 USD.">
   <meta name="theme-color" content="#09090b">
   <link rel="canonical" href="https://emivir.dev/">
 
   <!-- Favicons -->
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 
   <!-- Open Graph (WhatsApp, Facebook, LinkedIn, Instagram) -->
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale" content="es_LA">
   <meta property="og:site_name" content="emivir.dev">
   <meta property="og:url" content="https://emivir.dev/">
-  <meta property="og:title" content="emivir.dev — Páginas web simples para tu negocio">
-  <meta property="og:description" content="Tu página web lista en pocos días, con dirección .com y correo propio desde $80 USD. Pago único y sin enredos técnicos.">
+  <meta property="og:title" content="emivir.dev — Páginas web para tu negocio o proyecto">
+  <meta property="og:description" content="Tu página web lista en pocos días, con dominio .com y correo profesional desde $80 USD. Para negocios, independientes y proyectos en marcha.">
   <meta property="og:image" content="https://emivir.dev/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -27,8 +27,8 @@
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="emivir.dev — Páginas web simples para tu negocio">
-  <meta name="twitter:description" content="Tu página web lista en pocos días, con dirección .com y correo propio desde $80 USD.">
+  <meta name="twitter:title" content="emivir.dev — Páginas web para tu negocio o proyecto">
+  <meta name="twitter:description" content="Tu página web lista en pocos días, con dominio .com y correo profesional desde $80 USD.">
   <meta name="twitter:image" content="https://emivir.dev/og-image.png">
 
   <!-- Datos estructurados para Google (Schema.org) -->
@@ -38,8 +38,15 @@
     "@type": "ProfessionalService",
     "name": "emivir.dev",
     "url": "https://emivir.dev/",
+    "image": "https://emivir.dev/og-image.png",
     "email": "hola@emivir.dev",
-    "description": "Diseño de páginas web rápidas y simples para negocios y profesionales independientes, con dirección propia y correo profesional.",
+    "sameAs": [
+      "https://github.com/emivirdev",
+      "https://instagram.com/emivirdev"
+    ],
+    "description": "Diseño y desarrollo de páginas y aplicaciones web para negocios, emprendedores, profesionales independientes y proyectos, con dominio .com y correo profesional.",
+    "areaServed": "Latinoamérica y clientes de habla hispana",
+    "availableLanguage": ["es", "en"],
     "priceRange": "$80 - $220+",
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -48,23 +55,29 @@
         {
           "@type": "Offer",
           "name": "Plan Esencial",
+          "url": "https://emivir.dev/#planes",
           "price": "80",
           "priceCurrency": "USD",
-          "description": "Página completa de una vista (hasta 5 secciones), dirección propia por el primer año, 1 correo profesional y botón de WhatsApp."
+          "description": "Página completa de una vista (hasta 5 secciones), dominio .com estándar por el primer año, 1 correo profesional y botón de WhatsApp."
         },
         {
           "@type": "Offer",
           "name": "Plan Negocio",
+          "url": "https://emivir.dev/#planes",
           "price": "140",
           "priceCurrency": "USD",
-          "description": "Hasta 5 pantallas separadas, formulario de contacto, hasta 3 correos profesionales y mapa interactivo."
+          "description": "Sitio con varias pantallas separadas, formulario de contacto, hasta 3 correos profesionales y mapa interactivo."
         },
         {
           "@type": "Offer",
           "name": "Plan A medida",
-          "price": "220",
-          "priceCurrency": "USD",
-          "description": "Catálogo de hasta 30 productos con pedidos por WhatsApp, opción en dos idiomas o funciones personalizadas."
+          "url": "https://emivir.dev/#planes",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": "220",
+            "priceCurrency": "USD"
+          },
+          "description": "Aplicaciones web a medida, catálogos con pedidos por WhatsApp, sitios en varios idiomas, cuentas de usuario o paneles administrativos."
         }
       ]
     }
@@ -73,7 +86,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="/styles.css?v=5">
 </head>
 <body>
   <a href="#contenido" class="skip-link">Saltar al contenido principal</a>
@@ -94,6 +107,7 @@
         <a href="#planes">Planes</a>
         <a href="#proceso">Cómo funciona</a>
         <a href="#preguntas">Preguntas</a>
+        <a href="/sobre-mi/">Sobre mí</a>
         <a href="#contacto" class="nav-cta">Hablemos</a>
       </nav>
     </div>
@@ -105,9 +119,9 @@
       <div class="container">
         <div class="hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow mono">Diseño web directo y sin complicaciones</p>
+            <p class="eyebrow mono">Diseño y desarrollo web</p>
             <h1 id="hero-title">
-              Hago la página web de tu negocio, lista para
+              Tu página web lista para
               <span class="doodle-mark">
                 recibir clientes
                 <svg class="doodle-underline" viewBox="0 0 320 18" fill="none" aria-hidden="true" preserveAspectRatio="none">
@@ -117,7 +131,7 @@
               </span>.
             </h1>
             <p class="hero-lead">
-              <strong>¡Hola, soy Emivir!</strong> Cuéntame qué haces y en pocos días tienes tu página lista, con dirección y correo propios, sin enredos técnicos.
+              <strong>Hola, soy Emivir.</strong> Cuéntame qué haces y en pocos días tendrás tu sitio funcionando, con dominio .com y correo profesional. Pensado para negocios, independientes y proyectos en marcha.
             </p>
 
             <div class="hero-actions">
@@ -159,7 +173,7 @@
                 <circle cx="92" cy="106" r="4" fill="#3f3f46"/>
                 <!-- Barra de dirección -->
                 <rect x="122" y="97" width="194" height="18" rx="4" fill="#09090b" stroke="#27272f" stroke-width="1"/>
-                <text x="142" y="110" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="10">tunegocio.com</text>
+                <text x="142" y="110" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="10">tusitio.com</text>
 
                 <!-- Contenido interno estilizado -->
                 <rect x="72" y="150" width="142" height="14" rx="3" fill="#f4f4f5"/>
@@ -197,8 +211,8 @@
                 <rect x="292" y="38" width="174" height="58" rx="8" fill="#14141a" stroke="#32323c" stroke-width="1.5"/>
                 <path d="M312 58 L325 68 L338 58" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                 <rect x="310" y="55" width="30" height="22" rx="3" stroke="#34d399" stroke-width="1.8"/>
-                <text x="350" y="64" fill="#f4f4f5" font-family="JetBrains Mono, monospace" font-size="10.5">contacto@</text>
-                <text x="350" y="79" fill="#8c8c96" font-family="JetBrains Mono, monospace" font-size="10">tunegocio.com</text>
+                <text x="350" y="64" fill="#f4f4f5" font-family="JetBrains Mono, monospace" font-size="10.5">hola@</text>
+                <text x="350" y="79" fill="#8c8c96" font-family="JetBrains Mono, monospace" font-size="10">tusitio.com</text>
               </g>
 
               <!-- Flecha doodle curva conectando correo con la web -->
@@ -209,37 +223,139 @@
 
         <dl class="facts-grid">
           <div class="fact-item">
-            <dt class="fact-label">Entrega desde que envías tu info</dt>
+            <dt class="fact-label">En planes Esencial y Negocio</dt>
             <dd class="fact-value mono">3 a 5 días</dd>
           </div>
           <div class="fact-item">
-            <dt class="fact-label">Sin cuotas mensuales obligatorias</dt>
+            <dt class="fact-label">Creación de tu página web</dt>
             <dd class="fact-value mono">Pago único</dd>
           </div>
           <div class="fact-item">
-            <dt class="fact-label">Tu dirección .com y correo propio</dt>
+            <dt class="fact-label">Dominio .com y correo propio</dt>
             <dd class="fact-value mono">Todo incluido</dd>
           </div>
         </dl>
       </div>
     </section>
 
-    <!-- Ejemplos en vivo + espacios para próximas muestras -->
+    <!-- Ejemplos reales ordenados por nivel de plan: Esencial -> Negocio -> A medida -->
     <section id="ejemplos" class="section" aria-labelledby="ejemplos-title">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-index mono">01 / Ejemplos</span>
           <h2 id="ejemplos-title" class="title-with-doodle">
-            Páginas de muestra
+            Proyectos reales
             <svg class="inline-spark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
               <path d="M16 4V11M16 21V28M4 16H11M21 16H28M8 8L12 12M20 20L24 24M24 8L20 12M12 20L8 24" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
             </svg>
           </h2>
-          <p>Proyectos reales en vivo que puedes abrir y probar directamente desde aquí.</p>
+          <p>Un proyecto por cada nivel de plan para que puedas abrirlos y ver el resultado en vivo.</p>
         </div>
 
         <div class="demos-grid" aria-label="Ejemplos de proyectos en vivo">
-          <!-- Proyecto 01: Academia119 -->
+          <!-- Proyecto 01: MigraVentura (Plan Esencial · En desarrollo) -->
+          <article class="demo-card reveal">
+            <a
+              href="https://migraventura.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="demo-browser-link"
+              aria-label="Abrir avance de MigraVentura en una pestaña nueva"
+            >
+              <div class="skel-browser">
+                <div class="skel-bar">
+                  <span class="skel-dots"><i></i><i></i><i></i></span>
+                  <span class="demo-url mono">migraventura.vercel.app</span>
+                </div>
+                <div class="demo-shot-wrap">
+                  <img
+                    src="/previews/migraventura.webp"
+                    alt="Captura del inicio de MigraVentura"
+                    width="960"
+                    height="540"
+                    loading="lazy"
+                    decoding="async"
+                    class="demo-shot"
+                  >
+                </div>
+              </div>
+            </a>
+
+            <div class="demo-body">
+              <span class="demo-meta mono">
+                <span class="demo-plan">Plan Esencial</span> · Asesoría migratoria
+                <span class="demo-status">En desarrollo</span>
+              </span>
+              <h3>MigraVentura</h3>
+              <p>
+                Página de una sola vista para servicios de visas, residencias y pasaportes. Reúne los servicios, preguntas frecuentes y contacto directo por WhatsApp en un solo lugar.
+              </p>
+
+              <div class="demo-foot">
+                <a
+                  href="https://migraventura.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                >
+                  Ver avance →
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 02: CCER (Plan Negocio · En desarrollo) -->
+          <article class="demo-card reveal">
+            <a
+              href="https://ccer-web.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="demo-browser-link"
+              aria-label="Abrir avance de Centro Cristiano El Redentor en una pestaña nueva"
+            >
+              <div class="skel-browser">
+                <div class="skel-bar">
+                  <span class="skel-dots"><i></i><i></i><i></i></span>
+                  <span class="demo-url mono">ccer-web.vercel.app</span>
+                </div>
+                <div class="demo-shot-wrap">
+                  <img
+                    src="/previews/ccer.webp"
+                    alt="Captura del inicio de Centro Cristiano El Redentor"
+                    width="960"
+                    height="540"
+                    loading="lazy"
+                    decoding="async"
+                    class="demo-shot"
+                  >
+                </div>
+              </div>
+            </a>
+
+            <div class="demo-body">
+              <span class="demo-meta mono">
+                <span class="demo-plan">Plan Negocio</span> · Comunidad
+                <span class="demo-status">En desarrollo</span>
+              </span>
+              <h3>Centro Cristiano El Redentor</h3>
+              <p>
+                Sitio multipantalla con inicio, misión y liderazgo, artículos con filtros por tema, horarios, prédicas y guía de visita con mapa interactivo, rutas de transporte y contacto por WhatsApp.
+              </p>
+
+              <div class="demo-foot">
+                <a
+                  href="https://ccer-web.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                >
+                  Ver avance →
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 03: Academia119 (Plan A medida) -->
           <article class="demo-card reveal">
             <a
               href="https://academia119.com"
@@ -255,7 +371,7 @@
                 </div>
                 <div class="demo-shot-wrap">
                   <img
-                    src="previews/academia119.webp"
+                    src="/previews/academia119.webp"
                     alt="Captura del inicio de Academia119"
                     width="960"
                     height="540"
@@ -271,7 +387,7 @@
               <span class="demo-meta mono"><span class="demo-plan">Plan A medida</span> · Educación</span>
               <h3>Academia119</h3>
               <p>
-                Página informativa y campus virtual para cursos bíblicos gratuitos en vivo. Los estudiantes ven las fechas, acceden a sus clases por semana y registran su asistencia desde un solo lugar.
+                Web pública y campus virtual propios para cursos bíblicos en vivo. Incluye cuentas de usuario, aula del estudiante con asistencia en vivo, panel de profesor y administración.
               </p>
 
               <div class="demo-foot">
@@ -294,84 +410,6 @@
               </div>
             </div>
           </article>
-
-          <!-- Proyecto 02: MigraVentura -->
-          <article class="demo-card reveal">
-            <a
-              href="https://migraventura.vercel.app"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="demo-browser-link"
-              aria-label="Abrir MigraVentura en una pestaña nueva"
-            >
-              <div class="skel-browser">
-                <div class="skel-bar">
-                  <span class="skel-dots"><i></i><i></i><i></i></span>
-                  <span class="demo-url mono">migraventura.vercel.app</span>
-                </div>
-                <div class="demo-shot-wrap">
-                  <img
-                    src="previews/migraventura.webp"
-                    alt="Captura del inicio de MigraVentura"
-                    width="960"
-                    height="540"
-                    loading="lazy"
-                    decoding="async"
-                    class="demo-shot"
-                  >
-                </div>
-              </div>
-            </a>
-
-            <div class="demo-body">
-              <span class="demo-meta mono"><span class="demo-plan">Plan A medida</span> · Asesoría migratoria</span>
-              <h3>MigraVentura</h3>
-              <p>
-                Página de servicios de visas, residencias y pasaportes disponible en español e inglés. Cada trámite incluye botón directo a WhatsApp para recibir consultas al instante.
-              </p>
-
-              <div class="demo-foot">
-                <a
-                  href="https://migraventura.vercel.app"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-link"
-                >
-                  Visitar sitio →
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Skeleton 03 -->
-          <article class="demo-card demo-skeleton reveal" aria-hidden="true">
-            <div class="skel-browser">
-              <div class="skel-bar">
-                <span class="skel-dots"><i></i><i></i><i></i></span>
-                <span class="skel-url"></span>
-              </div>
-              <svg viewBox="0 0 360 202.5" fill="none" class="skel-wire">
-                <rect x="108" y="30" width="144" height="12" rx="3" fill="#23232e"/>
-                <rect x="132" y="50" width="96" height="7" rx="2" fill="#1b1b24"/>
-                <rect x="26" y="78" width="92" height="84" rx="5" stroke="#282834" stroke-width="1.5"/>
-                <rect x="134" y="78" width="92" height="84" rx="5" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.5"/>
-                <rect x="242" y="78" width="92" height="84" rx="5" stroke="#282834" stroke-width="1.5"/>
-                <circle cx="180" cy="112" r="14" stroke="#34d399" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="3 3"/>
-                <line x1="154" y1="142" x2="206" y2="142" stroke="#2c2c38" stroke-width="2" stroke-linecap="round"/>
-                <path d="M318 32 L322 40 L330 44 L322 48 L318 56 L314 48 L306 44 L314 40 Z" stroke="#34d399" stroke-opacity="0.5" stroke-width="1.4"/>
-              </svg>
-            </div>
-            <div class="demo-body">
-              <span class="skel-line skel-sm"></span>
-              <span class="skel-line skel-title"></span>
-              <span class="skel-line skel-text"></span>
-              <span class="skel-line skel-text skel-short"></span>
-              <div class="skel-foot">
-                <span class="skel-line skel-cta"></span>
-                <span class="skel-tag mono">03</span>
-              </div>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -382,8 +420,8 @@
         <div class="section-head section-head-row reveal">
           <div>
             <span class="section-index mono">02 / Planes</span>
-            <h2 id="planes-title">Precios claros, sin letra pequeña</h2>
-            <p>Desde el primer día sabes exactamente cuánto pagas y todo lo que recibes funcionando.</p>
+            <h2 id="planes-title">Elige el plan que encaja contigo</h2>
+            <p>Desde el primer día sabes exactamente cuánto cuesta y todo lo que recibes funcionando.</p>
           </div>
           <svg class="plans-doodle" viewBox="0 0 130 74" fill="none" aria-hidden="true">
             <path d="M10 14 C54 6 92 22 106 60" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 6"/>
@@ -397,7 +435,7 @@
             <div class="plan-top">
               <span class="plan-num mono">Plan 01</span>
               <h3>Esencial</h3>
-              <p class="plan-desc">Ideal para empezar hoy mismo y verte profesional frente a tus clientes.</p>
+              <p class="plan-desc">Ideal si estás empezando, trabajas por tu cuenta o quieres dar buena impresión desde hoy.</p>
               <div class="plan-price">
                 <span class="amount mono">$80</span>
                 <span class="currency">USD · pago único</span>
@@ -406,9 +444,9 @@
 
             <ul class="plan-list">
               <li>Página completa de una vista (hasta 5 secciones: inicio, servicios, fotos y contacto)</li>
-              <li>Se ve perfecta en celular y computadora</li>
-              <li>Tu dirección propia por el primer año (ej. tunegocio.com)</li>
-              <li>1 correo profesional (ej. contacto@tunegocio.com)</li>
+              <li>Se ve bien en celular y computadora</li>
+              <li>Dominio .com estándar por el primer año (ej. tusitio.com)</li>
+              <li>1 correo profesional (ej. hola@tusitio.com)</li>
               <li>Botón directo a tu WhatsApp</li>
               <li>Hasta 2 rondas de cambios antes de publicar</li>
             </ul>
@@ -420,7 +458,7 @@
             <div class="plan-top">
               <span class="plan-num mono">Plan 02 — Más elegido</span>
               <h3>Negocio</h3>
-              <p class="plan-desc">Para negocios que necesitan mostrar varios servicios o su trabajo con más detalle.</p>
+              <p class="plan-desc">Para negocios, profesionales o comunidades que necesitan varias pantallas y contenido organizado.</p>
               <div class="plan-price">
                 <span class="amount mono">$140</span>
                 <span class="currency">USD · pago único</span>
@@ -429,11 +467,11 @@
 
             <ul class="plan-list">
               <li>Todo lo incluido en el Plan Esencial</li>
-              <li>Hasta 5 pantallas separadas (Inicio, Servicios, Galería, Preguntas y Contacto)</li>
-              <li>Formulario para recibir consultas directo en tu correo</li>
-              <li>Preparada para aparecer más fácil en búsquedas de Google</li>
+              <li>Varias pantallas separadas (Inicio, Nosotros, Servicios, Artículos o Galería y Contacto)</li>
+              <li>Formulario de consultas o enlaces organizados por tema</li>
+              <li>Estructura preparada para búsquedas en Google</li>
               <li>Hasta 3 correos profesionales (hola@, ventas@, etc.)</li>
-              <li>Mapa interactivo con la ubicación de tu negocio</li>
+              <li>Mapa interactivo y guía de ubicación si recibes visitas</li>
               <li>Hasta 2 rondas de cambios antes de publicar</li>
             </ul>
 
@@ -444,7 +482,7 @@
             <div class="plan-top">
               <span class="plan-num mono">Plan 03</span>
               <h3>A medida</h3>
-              <p class="plan-desc">Para catálogos con pedidos por WhatsApp, páginas en dos idiomas o funciones especiales.</p>
+              <p class="plan-desc">Para proyectos que requieren desarrollo propio: catálogos, sitios en varios idiomas o aplicaciones web.</p>
               <div class="plan-price">
                 <span class="amount mono">$220+</span>
                 <span class="currency">USD · según tu proyecto</span>
@@ -453,11 +491,11 @@
 
             <ul class="plan-list">
               <li>Todo lo incluido en el Plan Negocio</li>
-              <li>Catálogo de hasta 30 productos con botón de pedido por WhatsApp</li>
-              <li>Opción en español e inglés</li>
-              <li>Funciones o secciones especiales según tu proyecto</li>
+              <li>Aplicaciones web a medida (cuentas de usuario, paneles de administración o áreas privadas)</li>
+              <li>Catálogos con pedidos por WhatsApp o sitios en dos idiomas</li>
+              <li>Integraciones y funciones diseñadas para tu proyecto</li>
               <li>Hasta 5 correos profesionales para tu equipo</li>
-              <li>Hasta 3 rondas de cambios antes de publicar</li>
+              <li>Plazo de entrega y rondas de cambios acordados según el alcance</li>
             </ul>
 
             <a href="#contacto" class="btn btn-secondary plan-btn" data-select-plan="Plan A medida">Cotizar mi idea</a>
@@ -470,9 +508,10 @@
             <path d="M13.5 18L16.7 21.2L23 14.8" stroke="#f4f4f5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
           <div>
-            <span class="mono note-title">Sobre tiempos, renovaciones y cambios futuros</span>
+            <span class="mono note-title">Sobre tiempos, dominio y renovaciones</span>
             <p>
-              El plazo de entrega (<strong>3 a 5 días</strong>) empieza a contar desde que me envías tus textos y fotos. Tu página no tiene mensualidades obligatorias: al cumplirse el primer año solo se renueva tu dirección en internet (aprox. $15 al año), o puedes activar el soporte opcional de <strong>$30 al año</strong>, que incluye esa renovación y <strong>hasta 4 cambios pequeños al año</strong> (precios, horarios, textos o fotos). Si más adelante necesitas cambios grandes, como nuevas pantallas o funciones, se cotizan aparte.
+              En los planes Esencial y Negocio, el plazo estimado de <strong>3 a 5 días</strong> empieza cuando envías tu información base; en proyectos a medida definimos el calendario juntos según lo que necesites. El dominio incluido cubre una dirección <strong>.com estándar</strong> disponible a precio regular (aprox. $15/año) y queda a tu nombre. Al cumplirse el primer año solo se renueva el dominio, o puedes activar el soporte opcional de <strong>$30 al año</strong>, que incluye la renovación y <strong>hasta 4 cambios pequeños al año</strong> (precios, horarios, textos o fotos).
+              <a href="/terminos/" class="inline-link">Ver condiciones →</a>
             </p>
           </div>
         </div>
@@ -484,8 +523,8 @@
       <div class="container">
         <div class="section-head reveal">
           <span class="section-index mono">03 / Cómo funciona</span>
-          <h2 id="proceso-title">Cuatro pasos simples, sin reuniones eternas</h2>
-          <p>No tienes que encargarte de nada técnico. Yo guío todo de principio a fin.</p>
+          <h2 id="proceso-title">Cuatro pasos para sacar tu web al aire</h2>
+          <p>Te acompaño desde organizar tu información hasta dejar el sitio publicado y funcionando.</p>
         </div>
 
         <ol class="steps-grid">
@@ -497,8 +536,8 @@
                 <path d="M12 14H24M12 19H19" stroke="#f4f4f5" stroke-width="1.8" stroke-linecap="round"/>
               </svg>
             </div>
-            <h3>Me cuentas de tu negocio</h3>
-            <p>Me escribes por WhatsApp o correo y me cuentas qué ofreces, qué te gustaría mostrar y si ya tienes logo o fotos.</p>
+            <h3>Me cuentas tu idea</h3>
+            <p>Me escribes por WhatsApp o correo y me cuentas qué ofreces o qué quieres mostrar, aunque todavía estés definiendo tu marca, logo o fotos.</p>
           </li>
 
           <li class="step-item reveal">
@@ -511,7 +550,7 @@
               </svg>
             </div>
             <h3>Armo una primera versión</h3>
-            <p>Una vez me envías tus textos y fotos, en 3 a 5 días te paso un enlace privado para que la pruebes en tu celular y me indiques tus ajustes.</p>
+            <p>Una vez envías tu información base, te paso un enlace privado para que pruebes la página en tu celular y me indiques tus ajustes.</p>
           </li>
 
           <li class="step-item reveal">
@@ -524,7 +563,7 @@
               </svg>
             </div>
             <h3>Dejo todo configurado</h3>
-            <p>Registro tu dirección propia (como tunegocio.com) y dejo listo tu correo profesional para que puedas enviar y recibir mensajes.</p>
+            <p>Registro tu dominio propio (como tusitio.com) y dejo listo tu correo profesional para enviar y recibir mensajes.</p>
           </li>
 
           <li class="step-item reveal">
@@ -557,7 +596,15 @@
                 <span>¿Necesito saber algo de computadoras o programación?</span>
                 <span class="faq-icon mono" aria-hidden="true">+</span>
               </summary>
-              <p>No, absolutamente nada. Tú solo me cuentas sobre tu negocio y me pasas tus fotos o información por WhatsApp; yo me encargo de construir la página, registrar tu dirección y dejar funcionando tu correo.</p>
+              <p>Para nada. Tú me cuentas qué haces y me pasas tu información por WhatsApp; yo me encargo de construir la página, registrar tu dominio y dejar funcionando tu correo.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>¿Qué pasa si todavía no tengo marca, logo o fotos profesionales?</span>
+                <span class="faq-icon mono" aria-hidden="true">+</span>
+              </summary>
+              <p>Podemos trabajar perfectamente así. Muchos clientes empiezan usando su propio nombre o una idea recién nacida. Te ayudo a ordenar los textos con una charla corta, armamos un encabezado limpio con tu nombre mientras decides si luego creas un logo y complementamos con fotografías libres de derechos de buena calidad.</p>
             </details>
 
             <details class="faq-item">
@@ -565,7 +612,15 @@
                 <span>¿Tengo que pagar todos los meses para que mi página siga en línea?</span>
                 <span class="faq-icon mono" aria-hidden="true">+</span>
               </summary>
-              <p>No. La creación de tu página es un pago único. Lo único que se renueva una vez al año es el nombre de tu dirección (como tunegocio.com), que cuesta alrededor de $15 anuales a partir del segundo año.</p>
+              <p>La creación de tu página es un pago único. Lo único que se renueva una vez al año es tu dominio (como tusitio.com), que cuesta alrededor de $15 anuales a partir del segundo año.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>¿El dominio y la página quedan siendo míos?</span>
+                <span class="faq-icon mono" aria-hidden="true">+</span>
+              </summary>
+              <p>Sí, 100% tuyos. El dominio y los archivos de tu página te pertenecen; si algún día decides trasladarlos a otra cuenta o trabajar con otra persona, te los entrego completos.</p>
             </details>
 
             <details class="faq-item">
@@ -573,23 +628,23 @@
                 <span>¿Qué pasa si más adelante quiero cambiar un precio, horario o foto?</span>
                 <span class="faq-icon mono" aria-hidden="true">+</span>
               </summary>
-              <p>Puedes pedirme cambios puntuales cuando los necesites, o activar el soporte anual opcional ($30 al año), que incluye la renovación de tu dirección y hasta 4 cambios pequeños al año (precios, horarios, textos o fotos). Si más adelante quieres agregar secciones nuevas o funciones más grandes, te lo cotizo aparte.</p>
+              <p>Puedes pedirme cambios puntuales cuando los necesites, o activar el soporte anual opcional ($30 al año), que incluye la renovación de tu dominio y hasta 4 cambios pequeños al año (precios, horarios, textos o fotos). Si más adelante quieres agregar secciones nuevas o funciones más grandes, te lo cotizo aparte.</p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span>¿Cómo funciona el correo con el nombre de mi negocio?</span>
+                <span>¿Cómo funciona el correo con mi propio dominio?</span>
                 <span class="faq-icon mono" aria-hidden="true">+</span>
               </summary>
-              <p>Te dejo configurado tu correo (por ejemplo, contacto@tunegocio.com) para que lo uses desde una aplicación muy sencilla en tu celular o computadora, o para que los mensajes te lleguen directo al correo que ya usas todos los días.</p>
+              <p>Te dejo configurado tu correo (por ejemplo, hola@tusitio.com) para usarlo desde una app sencilla en tu celular o computadora, o conectado al correo que ya usas todos los días.</p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span>¿Cómo se realiza el pago?</span>
+                <span>¿Cómo se realiza el pago y qué medios aceptas?</span>
                 <span class="faq-icon mono" aria-hidden="true">+</span>
               </summary>
-              <p>Se paga 50% al iniciar para reservar tu dirección web y comenzar el diseño, y el 50% restante cuando ves tu página terminada y me confirmas que estás conforme con el resultado.</p>
+              <p>Se paga 50% al iniciar para reservar tu dominio y comenzar el diseño, y el 50% restante cuando ves tu página terminada y confirmas que estás conforme. Acepto transferencia bancaria, PayPal y otros métodos que coordinamos directo por WhatsApp según tu país.</p>
             </details>
           </div>
 
@@ -622,8 +677,8 @@
         <div class="contact-grid">
           <div class="contact-copy reveal">
             <span class="section-index mono">05 / Contacto</span>
-            <h2 id="contacto-title">Cuéntame qué negocio tienes</h2>
-            <p>Escríbeme sin compromiso. Te respondo rápido y te digo cuál es la opción más práctica para ti.</p>
+            <h2 id="contacto-title">Cuéntame qué tienes en mente</h2>
+            <p>Escríbeme con toda confianza, tengas un negocio en marcha, trabajes por tu cuenta o estés lanzando una idea. Te respondo rápido y vemos juntos la opción más práctica para ti.</p>
 
             <!-- Flecha + avioncito doodle apuntando al formulario -->
             <svg class="contact-arrow" viewBox="0 0 230 56" fill="none" aria-hidden="true">
@@ -645,6 +700,10 @@
                 <span class="direct-value">Usualmente en menos de 24 horas</span>
               </div>
             </div>
+
+            <p class="about-inline-link">
+              ¿Quieres conocer primero quién está detrás? <a href="/sobre-mi/" class="inline-link">Lee sobre mí →</a>
+            </p>
           </div>
 
           <form class="contact-box reveal" id="whatsapp-form">
@@ -654,8 +713,8 @@
             </div>
 
             <div class="field">
-              <label for="business-type">¿De qué trata tu negocio o servicio?</label>
-              <input type="text" id="business-type" name="business" placeholder="Ej. Consultorio dental, pastelería, clases de inglés">
+              <label for="business-type">¿De qué trata tu proyecto, oficio o negocio?</label>
+              <input type="text" id="business-type" name="business" placeholder="Ej. Clases de inglés, fotógrafo independiente, pastelería">
             </div>
 
             <div class="field">
@@ -664,7 +723,7 @@
                 <option value="Plan Esencial ($80)">Plan Esencial — $80 USD</option>
                 <option value="Plan Negocio ($140)">Plan Negocio — $140 USD</option>
                 <option value="Plan A medida">Plan A medida — Desde $220 USD</option>
-                <option value="Aún no estoy seguro, necesito orientación">Todavía no sé, prefiero orientación</option>
+                <option value="orientacion">Todavía no sé, prefiero orientación</option>
               </select>
             </div>
 
@@ -684,14 +743,17 @@
       <div class="footer-brand">
         <span class="mono">&gt;_ emivir.dev</span>
         <span aria-hidden="true">—</span>
-        <span>Páginas web simples, rápidas y sin enredos.</span>
+        <span>Diseño y desarrollo web simple y rápido.</span>
       </div>
-      <div class="footer-right mono">
-        © <span id="year">2026</span> Emivir
-      </div>
+      <nav class="footer-links mono" aria-label="Enlaces legales e información">
+        <a href="/sobre-mi/">Sobre mí</a>
+        <a href="/terminos/">Condiciones</a>
+        <a href="/privacidad/">Privacidad</a>
+        <span>© <span id="year">2027</span> Emivir</span>
+      </nav>
     </div>
   </footer>
 
-  <script src="script.js?v=3"></script>
+  <script src="/script.js?v=4"></script>
 </body>
 </html>

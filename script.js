@@ -1,14 +1,6 @@
 // WhatsApp real con código de país (sin + ni espacios)
 const WHATSAPP_NUMBER = "18293204611";
 
-// 2. Pega aquí los enlaces reales de tus demos externas cuando los tengas.
-// Mientras estén vacíos (""), mostrarán "Enlace pronto".
-const EXTERNAL_DEMOS = {
-  viajes: "",
-  contadora: "",
-  tercero: ""
-};
-
 document.addEventListener("DOMContentLoaded", () => {
   const yearEl = document.getElementById("year");
   if (yearEl) {
@@ -34,22 +26,6 @@ document.addEventListener("DOMContentLoaded", () => {
     );
     reveals.forEach((el) => observer.observe(el));
   }
-
-  // Enlaces externos de ejemplos
-  document.querySelectorAll("[data-external-demo]").forEach((link) => {
-    const key = link.dataset.externalDemo;
-    const url = (EXTERNAL_DEMOS[key] || "").trim();
-
-    if (url) {
-      link.href = url;
-    } else {
-      link.removeAttribute("href");
-      link.removeAttribute("target");
-      link.setAttribute("aria-disabled", "true");
-      link.classList.add("is-pending");
-      link.textContent = "Enlace pronto";
-    }
-  });
 
   // Menú móvil
   const menuToggle = document.querySelector(".menu-toggle");
@@ -106,17 +82,25 @@ document.addEventListener("DOMContentLoaded", () => {
       const business = (document.getElementById("business-type")?.value || "").trim();
       const plan = (planSelect?.value || "Plan Esencial ($80)").trim();
 
+      const planLine =
+        plan === "orientacion"
+          ? "Todavía no sé qué plan me conviene y me gustaría recibir orientación. ¿Podemos conversar?"
+          : `Estuve viendo el ${plan}. ¿Podemos conversar?`;
+
       const lines = [
         name ? `Hola Emivir, soy ${name}.` : "Hola Emivir.",
         business
-          ? `Me interesa hacer una página web para mi negocio (${business}).`
-          : "Me interesa hacer una página web para mi negocio.",
-        `Estuve viendo el ${plan}. ¿Podemos conversar?`
+          ? `Me interesa hacer una página web (${business}).`
+          : "Me interesa hacer una página web.",
+        planLine
       ];
 
       const text = encodeURIComponent(lines.join(" "));
       const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
-      window.open(url, "_blank", "noopener");
+      const opened = window.open(url, "_blank", "noopener");
+      if (!opened) {
+        window.location.href = url;
+      }
     });
   }
 });
